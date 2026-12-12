@@ -1,0 +1,40 @@
+# CALLBY
+
+> CALLBY sends a vetted professional chauffeur to your own car and drives you home in it. London first, by invitation. Your car, our driver.
+
+## Pages
+- [Home](https://callby.app/): what CALLBY is, how a booking works, the three ways to book, chauffeur vetting, founders and the invitation form
+- [Guides](https://callby.app/guides/): every guide, comparison and feature page
+- [About Oliver Hammond](https://callby.app/about/oliver-hammond/): who writes the guides
+
+## Guides
+- [A Chauffeur for Your Own Car in London, Explained: How It Works and What It Costs](https://callby.app/guides/chauffeur-for-your-own-car-explained/): How a chauffeur for your own car works in London: how they reach you without a car, insurance and handover, what the services charge, and who uses them.
+- [How Much Does a Chauffeur Cost in London? Hire, Transfers and Your Own Car Compared](https://callby.app/guides/cost-of-a-chauffeur-in-london/): What chauffeur services cost in London by the hour and per journey, how the pricing models differ, what drives the price, and what CALLBY charges.
+- [How to Get Your Car Back the Morning After: The Checklist Before You Collect It](https://callby.app/guides/how-to-get-your-car-back-the-morning-after/): You left the car in town last night. Before collecting it, check you are fit to drive, when the restriction resumes, and when to get driven home in it.
+- [How Long After Drinking Can I Drive? The Arithmetic Nobody Wants to Hear](https://callby.app/guides/how-long-after-drinking-can-i-drive/): How to work out roughly when alcohol has left your body using NHS unit figures, why the morning after is riskier than people think, and why there is no safe shortcut.
+- [Is It Illegal to Sleep in Your Car Drunk? The "In Charge" Offence Explained](https://callby.app/guides/is-it-illegal-to-sleep-in-your-car-drunk/): Sleeping it off in the car can be a criminal offence. What being in charge while over the limit means, the penalties, the defence, and what to do instead.
+- [Designated Driver Services in London: What Exists, What They Cost and How to Choose](https://callby.app/guides/designated-driver-service-london/): Designated driver and drive-you-home services in London: how they differ from taxis and chauffeur hire, what to check before handing over your keys, and costs.
+- [How Do I Get My Car Home After Drinking? Every Option, Honestly Costed](https://callby.app/guides/how-to-get-your-car-home-after-drinking/): You drove in, you have had a drink, and the car is outside. The five real ways to get it home in London, what each costs and risks, and the one most people forget.
+- [The UK Drink-Drive Limit Explained: Units, Breath, Blood and Why "Two Pints" Is Wrong](https://callby.app/guides/drink-drive-limit-uk-explained/): The legal alcohol limits in England, Wales, Northern Ireland and Scotland, how units work, why nobody can say how many drinks that is, and the roadside test.
+- [What Happens If You Are Caught Drink Driving in the UK? Penalties, Bans and the Years After](https://callby.app/guides/drink-driving-penalties-uk/): Drink driving penalties in the UK from GOV.UK: being in charge, refusing a test, the minimum ban, the rehabilitation course, and the years after a conviction.
+
+## Comparisons
+- [CALLBY vs Addison Lee: Booked Car or Your Own Car?](https://callby.app/compare/callby-vs-addison-lee/): How CALLBY compares with Addison Lee for a pre-booked journey in London: what each is for, how each is priced, what happens to your car, and when to choose which.
+- [CALLBY vs Traditional Chauffeur Hire: Your Car or Theirs?](https://callby.app/compare/callby-vs-chauffeur-hire/): How a chauffeur-for-your-own-car service differs from hiring a chauffeur-driven car in London, what each costs, and when the traditional service is the better choice.
+- [CALLBY vs Leaving the Car in Town Overnight: The Real Cost of Coming Back for It](https://callby.app/compare/callby-vs-leaving-the-car-overnight/): What it really costs to leave your car in central London overnight and collect it tomorrow, in money, time and risk, against a chauffeur driving it home.
+- [CALLBY vs Other Drive-You-Home Services: What to Compare Before You Hand Over Your Keys](https://callby.app/compare/callby-vs-other-drive-you-home-services/): Six things to compare before any drive-you-home service takes your keys: vetting, insurance, price, who turns up, what is recorded, and how CALLBY answers.
+- [CALLBY vs a London Black Cab: Cost, Your Car and the Morning After](https://callby.app/compare/callby-vs-black-cab/): How CALLBY compares with hailing a London black cab at the end of the night, including the TfL taxi tariffs, what happens to your car and which to choose.
+- [CALLBY vs Uber in London: Which Gets You and Your Car Home?](https://callby.app/compare/callby-vs-uber/): An honest comparison of CALLBY and Uber for a night out in London, covering price, what happens to your car, waiting times and when each is the better choice.
+
+## Features
+- [CALLBY Now, Reserve and Private: Which Booking Do You Need?](https://callby.app/features/three-ways-to-book/): The three ways to book a CALLBY chauffeur for your own car, what each is for, the notice each needs, and what they cost at launch.
+- [What CALLBY Costs: The Launch Tariff, Line by Line](https://callby.app/features/what-callby-costs/): CALLBY launch prices for a chauffeur in your own car in London: base fare, per-mile and per-minute rates, minimums, late-night, Reserve, Private and journey cover.
+- [How a CALLBY Booking Works, From First Tap to Keys Back in Your Hand](https://callby.app/features/how-a-callby-booking-works/): What happens when you book a CALLBY chauffeur for your own car, step by step, including the upfront price, the handover PIN and live tracking.
+- [Who Drives Your Car With CALLBY? How Chauffeurs Are Vetted](https://callby.app/features/vetted-chauffeurs/): Every CALLBY chauffeur is identity-checked, background-checked and approved per category of car. Here is what that means in practice, and what you see before they arrive.
+
+## Scenarios
+- [CALLBY for Christmas Party Season: December in London Without Leaving the Car](https://callby.app/for/callby-for-christmas-party-season/): Planning the car for December parties in central London, why the morning after catches people, and how to book CALLBY ahead for the nights you know about.
+
+## Legal
+- [Privacy policy](https://callby.app/privacy.html)
+- [Terms of service](https://callby.app/terms.html)

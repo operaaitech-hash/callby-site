@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Opening CALLBY</title><meta name="robots" content="noindex, nofollow" /><meta name="theme-color" content="#171717" />
+<link rel="icon" type="image/png" href="/assets/brand/mark-flat.png" />
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#171717;color:#F3F1EC;font-family:Inter,system-ui,sans-serif;text-align:center}a{color:#E7C495}img{width:56px;display:block;margin:0 auto 16px}</style>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), src=(q.get('src')||'direct').replace(/[^a-z0-9-]/gi,'').slice(0,80);
+  var live=false;
+  var url=live ? "https://callby.app/#invite" + '&ct=web_g_' + src : "https://callby.app/#invite";
+  try{ localStorage.setItem('callby_src', src); }catch(e){}
+  document.addEventListener('DOMContentLoaded',function(){ var a=document.getElementById('l'); if(a) a.href=url; });
+  setTimeout(function(){ location.replace(url); }, 60);
+})();
+</script></head>
+<body><div><img src="/assets/brand/mark-flat.png" alt="" /><p>Opening CALLBY. <a id="l" href="https://callby.app/#invite">Continue</a> if nothing happens.</p></div></body></html>
