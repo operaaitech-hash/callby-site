@@ -1,0 +1,14 @@
+year,area,collisions,killed,killed_or_seriously_injured,casualties,all_reported_injury_collisions,share_of_all_collisions_pct
+2024,North East,100,20,70,160,2905,3.4
+2024,North West,380,20,180,560,9695,3.9
+2024,Yorkshire and The Humber,420,10,170,650,9410,4.5
+2024,East Midlands,460,30,210,630,7896,5.8
+2024,West Midlands,330,30,140,550,8749,3.8
+2024,East of England,490,20,180,690,9774,5
+2024,South East,790,30,280,1110,15412,5.1
+2024,London,530,0,110,730,21000,2.5
+2024,South West,470,20,160,640,9006,5.2
+2024,England,3970,170,1500,5730,93847,4.2
+2024,Wales,220,20,120,350,2913,7.6
+2024,Scotland,180,30,120,280,4167,4.3
+2024,Great Britain,4360,220,1740,6350,100927,4.3

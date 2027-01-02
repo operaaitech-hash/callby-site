@@ -1,0 +1,8 @@
+period,offence_code,offence,people_sentenced,banned_for_the_offence,banned_under_points_rule,points_not_banned,neither,people_fined,mean_fine_gbp,immediate_custody
+July 2025 to June 2026,80302,Driving or attempting to drive over the alcohol limit,24567,24433,0,50,84,19453,374.06,184
+July 2025 to June 2026,80303,Failing to provide a specimen when driving or attempting to drive (drink or drug),6751,6676,5,27,43,2927,423.16,269
+July 2025 to June 2026,80305,In charge of a vehicle over the alcohol limit,2009,598,205,1195,11,1727,322.56,10
+July 2025 to June 2026,80306,In charge of a vehicle and failing to provide a specimen (drink or drug),873,347,50,460,16,673,309.07,10
+July 2025 to June 2026,80309,Driving or attempting to drive while unfit through drink,262,260,0,1,1,187,408.35,5
+July 2025 to June 2026,80307,Failing to provide a roadside breath test,184,6,6,167,5,171,188.81,0
+July 2025 to June 2026,80311,In charge of a vehicle while unfit through drink,102,23,14,64,1,80,321.76,0

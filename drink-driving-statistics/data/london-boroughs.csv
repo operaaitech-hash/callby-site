@@ -1,0 +1,34 @@
+borough,from_year,to_year,collisions_five_year_sum,casualties_five_year_sum,too_small_to_compare
+Barking and Dagenham,2020,2024,70,100,no
+Barnet,2020,2024,90,140,no
+Bexley,2020,2024,60,60,no
+Brent,2020,2024,120,180,no
+Bromley,2020,2024,130,170,no
+Camden,2020,2024,50,70,no
+City of London,2020,2024,0,10,yes
+Croydon,2020,2024,100,170,no
+Ealing,2020,2024,110,140,no
+Enfield,2020,2024,110,160,no
+Greenwich,2020,2024,80,140,no
+Hackney,2020,2024,60,80,no
+Hammersmith and Fulham,2020,2024,40,50,yes
+Haringey,2020,2024,70,100,no
+Harrow,2020,2024,70,90,no
+Havering,2020,2024,110,160,no
+Hillingdon,2020,2024,120,160,no
+Hounslow,2020,2024,110,180,no
+Islington,2020,2024,50,50,no
+Kensington and Chelsea,2020,2024,40,50,yes
+Kingston upon Thames,2020,2024,40,50,yes
+Lambeth,2020,2024,110,130,no
+Lewisham,2020,2024,90,130,no
+Merton,2020,2024,50,60,no
+Newham,2020,2024,90,120,no
+Redbridge,2020,2024,90,150,no
+Richmond upon Thames,2020,2024,50,50,no
+Southwark,2020,2024,60,80,no
+Sutton,2020,2024,60,60,no
+Tower Hamlets,2020,2024,80,110,no
+Waltham Forest,2020,2024,60,80,no
+Wandsworth,2020,2024,80,100,no
+Westminster,2020,2024,100,100,no
